@@ -46,7 +46,7 @@
     "goles": [
         {"gol": "1-0", "minuto": "46'", "descripcion": "Centro de Kelly desde la derecha que remata entrando en el segundo palo <span class=\"azul\">Russo</span>."},
         {"gol": "2-0", "minuto": "49'", "descripcion": "Internada de Kelly por la derecha y su centro al punto de penalti lo remata de cabeza picado <span class=\"azul\">Mariona</span>."},
-        {"gol": "3-0", "minuto": "59'", "descripcion": "Falta lateral que bota McCabe, el balón queda muerto tras tocar entre Lakrar y Catley, y <span class=\"azul\">Russo</span> lo empalma a la red."}
+        {"gol": "3-0", "minuto": "59'", "descripcion": "Falta lateral que bota McCabe, el balón queda muerto tras tocar entre Lakrar y Catley, y <span class=\"azul\">Russo</span> lo aprovecha."}
     ],
     "penaltis": []
 }
