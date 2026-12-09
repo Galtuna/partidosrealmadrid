@@ -4,7 +4,7 @@
     "eliminatorias": [],
     "liga": {
         "jornadas": [
-            {"partido": "Real Madrid 2 - 1 Betis", "enlace": "partido.html?cod=1314_liga_01"},
+            {"partido": "Real Madrid 2 - 1 Real Betis", "enlace": "partido.html?cod=1314_liga_01"},
             {"partido": "Granada 0 - 1 Real Madrid", "enlace": "partido.html?cod=1314_liga_02"},
             {"partido": "Real Madrid 3 - 1 Athletic", "enlace": "partido.html?cod=1314_liga_03"},
             {"partido": "Villarreal 2 - 2 Real Madrid", "enlace": "partido.html?cod=1314_liga_04"},
@@ -23,7 +23,7 @@
             {"partido": "Valencia 2 - 3 Real Madrid", "enlace": "partido.html?cod=1314_liga_17"},
             {"partido": "Real Madrid 3 - 0 Celta", "enlace": "partido.html?cod=1314_liga_18"},
             {"partido": "Espanyol 0 - 1 Real Madrid", "enlace": "partido.html?cod=1314_liga_19"},
-            {"partido": "Betis 0 - 5 Real Madrid", "enlace": "partido.html?cod=1314_liga_20"},
+            {"partido": "Real Betis 0 - 5 Real Madrid", "enlace": "partido.html?cod=1314_liga_20"},
             {"partido": "Real Madrid 2 - 0 Granada", "enlace": "partido.html?cod=1314_liga_21"},
             {"partido": "Athletic 1 - 1 Real Madrid", "enlace": "partido.html?cod=1314_liga_22"},
             {"partido": "Real Madrid 4 - 2 Villarreal", "enlace": "partido.html?cod=1314_liga_23"},
@@ -63,7 +63,7 @@
             {"equipo": "Almería", "pj": 38, "pg": 11, "pe": 7, "pp": 20, "gf": 43, "gc": 71, "puntos": 40},
             {"equipo": "Osasuna", "pj": 38, "pg": 10, "pe": 9, "pp": 19, "gf": 32, "gc": 62, "puntos": 39, "icono": "abajo.png"},
             {"equipo": "Valladolid", "pj": 38, "pg": 7, "pe": 15, "pp": 16, "gf": 38, "gc": 60, "puntos": 36, "icono": "abajo.png"},
-            {"equipo": "Betis", "pj": 38, "pg": 6, "pe": 7, "pp": 25, "gf": 36, "gc": 78, "puntos": 25, "icono": "abajo.png"}
+            {"equipo": "Real Betis", "pj": 38, "pg": 6, "pe": 7, "pp": 25, "gf": 36, "gc": 78, "puntos": 25, "icono": "abajo.png"}
         ],
         "ascensos": ["Eibar", "Deportivo", "Córdoba"],
         "extra": ""

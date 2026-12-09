@@ -23,7 +23,7 @@
             {"partido": "Real Madrid 1 - 0 Rayo Vallecano", "enlace": "partido.html?cod=1819_liga_16"},
             {"partido": "Villarreal 2 - 2 Real Madrid", "enlace": "partido.html?cod=1819_liga_17"},
             {"partido": "Real Madrid 0 - 2 Real Sociedad", "enlace": "partido.html?cod=1819_liga_18"},
-            {"partido": "Betis 1 - 2 Real Madrid", "enlace": "partido.html?cod=1819_liga_19"},
+            {"partido": "Real Betis 1 - 2 Real Madrid", "enlace": "partido.html?cod=1819_liga_19"},
             {"partido": "Real Madrid 2 - 0 Sevilla", "enlace": "partido.html?cod=1819_liga_20"},
             {"partido": "Espanyol 2 - 4 Real Madrid", "enlace": "partido.html?cod=1819_liga_21"},
             {"partido": "Real Madrid 3 - 0 Alavés", "enlace": "partido.html?cod=1819_liga_22"},
@@ -42,7 +42,7 @@
             {"partido": "Rayo Vallecano 1 - 0 Real Madrid", "enlace": "partido.html?cod=1819_liga_35"},
             {"partido": "Real Madrid 3 - 2 Villarreal", "enlace": "partido.html?cod=1819_liga_36"},
             {"partido": "Real Sociedad 3 - 1 Real Madrid", "enlace": "partido.html?cod=1819_liga_37"},
-            {"partido": "Real Madrid 0 - 2 Betis", "enlace": "partido.html?cod=1819_liga_38"}
+            {"partido": "Real Madrid 0 - 2 Real Betis", "enlace": "partido.html?cod=1819_liga_38"}
 
         ],
         "clasificacion": [
@@ -55,7 +55,7 @@
             {"equipo": "Espanyol", "pj": 38, "pg": 14, "pe": 11, "pp": 13, "gf": 48, "gc": 50, "puntos": 53, "icono": "eurle.png"},
             {"equipo": "Athletic", "pj": 38, "pg": 13, "pe": 14, "pp": 11, "gf": 41, "gc": 45, "puntos": 53},
             {"equipo": "Real Sociedad", "pj": 38, "pg": 13, "pe": 11, "pp": 14, "gf": 45, "gc": 46, "puntos": 50},
-            {"equipo": "Betis", "pj": 38, "pg": 14, "pe": 8, "pp": 16, "gf": 44, "gc": 52, "puntos": 50},
+            {"equipo": "Real Betis", "pj": 38, "pg": 14, "pe": 8, "pp": 16, "gf": 44, "gc": 52, "puntos": 50},
             {"equipo": "Alavés", "pj": 38, "pg": 13, "pe": 11, "pp": 14, "gf": 39, "gc": 50, "puntos": 50},
             {"equipo": "Eibar", "pj": 38, "pg": 11, "pe": 14, "pp": 13, "gf": 46, "gc": 50, "puntos": 47},
             {"equipo": "Leganés", "pj": 38, "pg": 11, "pe": 12, "pp": 15, "gf": 37, "gc": 43, "puntos": 45},

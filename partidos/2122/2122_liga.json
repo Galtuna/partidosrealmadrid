@@ -6,7 +6,7 @@
         "jornadas": [
             {"partido": "Alavés 1 - 4 Real Madrid", "enlace": "partido.html?cod=2122_liga_01"},
             {"partido": "Levante 3 - 3 Real Madrid", "enlace": "partido.html?cod=2122_liga_02"},
-            {"partido": "Betis 0 - 1 Real Madrid", "enlace": "partido.html?cod=2122_liga_03"},
+            {"partido": "Real Betis 0 - 1 Real Madrid", "enlace": "partido.html?cod=2122_liga_03"},
             {"partido": "Real Madrid 5 - 2 Celta", "enlace": "partido.html?cod=2122_liga_04"},
             {"partido": "Valencia 1 - 2 Real Madrid", "enlace": "partido.html?cod=2122_liga_05"},
             {"partido": "Real Madrid 6 - 1 Mallorca", "enlace": "partido.html?cod=2122_liga_06"},
@@ -41,14 +41,14 @@
             {"partido": "Atlético Madrid 1 - 0 Real Madrid", "enlace": "partido.html?cod=2122_liga_35"},
             {"partido": "Real Madrid 6 - 0 Levante", "enlace": "partido.html?cod=2122_liga_36"},
             {"partido": "Cádiz 1 - 1 Real Madrid", "enlace": "partido.html?cod=2122_liga_37"},
-            {"partido": "Real Madrid 0 - 0 Betis", "enlace": "partido.html?cod=2122_liga_38"}
+            {"partido": "Real Madrid 0 - 0 Real Betis", "enlace": "partido.html?cod=2122_liga_38"}
         ],
         "clasificacion": [
             {"equipo": "Real Madrid", "pj": 38, "pg": 26, "pe": 8, "pp": 4, "gf": 80, "gc": 31, "puntos": 86, "icono": "champ.png"},
             {"equipo": "Barcelona", "pj": 38, "pg": 21, "pe": 10, "pp": 7, "gf": 68, "gc": 38, "puntos": 73, "icono": "champ.png"},
             {"equipo": "Atlético Madrid", "pj": 38, "pg": 21, "pe": 8, "pp": 9, "gf": 65, "gc": 43, "puntos": 71, "icono": "champ.png"},
             {"equipo": "Sevilla", "pj": 38, "pg": 18, "pe": 16, "pp": 4, "gf": 53, "gc": 30, "puntos": 70, "icono": "champ.png"},
-            {"equipo": "Betis", "pj": 38, "pg": 19, "pe": 8, "pp": 11, "gf": 62, "gc": 40, "puntos": 65, "icono": "eurle.png"},
+            {"equipo": "Real Betis", "pj": 38, "pg": 19, "pe": 8, "pp": 11, "gf": 62, "gc": 40, "puntos": 65, "icono": "eurle.png"},
             {"equipo": "Real Sociedad", "pj": 38, "pg": 17, "pe": 11, "pp": 10, "gf": 40, "gc": 37, "puntos": 62, "icono": "eurle.png"},
             {"equipo": "Villarreal", "pj": 38, "pg": 16, "pe": 11, "pp": 11, "gf": 63, "gc": 37, "puntos": 59, "icono": "confle.png"},
             {"equipo": "Athletic", "pj": 38, "pg": 14, "pe": 13, "pp": 11, "gf": 43, "gc": 36, "puntos": 55},

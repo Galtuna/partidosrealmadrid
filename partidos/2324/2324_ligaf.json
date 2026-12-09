@@ -4,7 +4,7 @@
     "eliminatorias": [],
     "liga": {
         "jornadas": [
-            {"partido": "Real Madrid 5 - 1 Betis", "enlace": "partido.html?cod=2324_ligaf_01"},
+            {"partido": "Real Madrid 5 - 1 Real Betis", "enlace": "partido.html?cod=2324_ligaf_01"},
             {"partido": "Valencia 0 - 2 Real Madrid", "enlace": "partido.html?cod=2324_ligaf_02"},
             {"partido": "Tenerife 1 - 2 Real Madrid", "enlace": "partido.html?cod=2324_ligaf_03"},
             {"partido": "Real Madrid 1 - 0 Villarreal", "enlace": "partido.html?cod=2324_ligaf_04"},
@@ -47,7 +47,7 @@
             {"equipo": "Real Sociedad", "pj": 30, "pg": 9, "pe": 9, "pp": 12, "gf": 40, "gc": 55, "puntos": 36},
             {"equipo": "Tenerife", "pj": 30, "pg": 8, "pe": 8, "pp": 14, "gf": 35, "gc": 48, "puntos": 32},
             {"equipo": "Eibar", "pj": 30, "pg": 8, "pe": 7, "pp": 15, "gf": 22, "gc": 48, "puntos": 31},
-            {"equipo": "Betis", "pj": 30, "pg": 8, "pe": 6, "pp": 16, "gf": 31, "gc": 69, "puntos": 30},
+            {"equipo": "Real Betis", "pj": 30, "pg": 8, "pe": 6, "pp": 16, "gf": 31, "gc": 69, "puntos": 30},
             {"equipo": "Valencia", "pj": 30, "pg": 8, "pe": 5, "pp": 17, "gf": 35, "gc": 64, "puntos": 29},
             {"equipo": "Levante Las Planas", "pj": 30, "pg": 6, "pe": 10, "pp": 14, "gf": 38, "gc": 58, "puntos": 28},
             {"equipo": "Granada", "pj": 30, "pg": 8, "pe": 3, "pp": 19, "gf": 33, "gc": 58, "puntos": 27},
