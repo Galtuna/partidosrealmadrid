@@ -5,8 +5,8 @@
     "fecha": "MIE 16/12/2026",
     "hora": "21:00",
     "arbitro": "Alina Peşu (Rumanía)",
-    "local": {"nombre": "AS Roma", "escudo": "rom.png", "goles": 0, "golesp": 0, "entrenador": "Gianpiero Piovani"},
-    "visitante": {"nombre": "Real Madrid CF", "escudo": "rma.png", "goles": 0, "golesp": 0, "entrenador": "Pau Quesada"},
+    "local": {"nombre": "AS Roma", "escudo": "rom.png", "goles": 1, "golesp": 0, "entrenador": "Gianpiero Piovani"},
+    "visitante": {"nombre": "Real Madrid CF", "escudo": "rma.png", "goles": 6, "golesp": 0, "entrenador": "Pau Quesada"},
     "titularesLocal": [
         {"dorsal": 24, "nombre": "Rachele Baldi", "salida": "0", "cambio": "0", "amarilla": "0", "roja": "0", "gol": 0, "golpp": 0, "lesion": 0},
         {"dorsal": 13, "nombre": "Elisabetta Oliviero", "salida": "0", "cambio": "0", "amarilla": "0", "roja": "0", "gol": 0, "golpp": 0, "lesion": 0},
@@ -51,7 +51,7 @@
         {"gol": "0-1", "minuto": "21'", "descripcion": "Centro de Athenea desde la derecha que remata <span class=\"azul\">Schröder</span> entrando en el primer palo."},
         {"gol": "0-2", "minuto": "28'", "descripcion": "Penalti de Oliviero sobre Silvia que transforma <span class=\"azul\">Caruso</span>."},
         {"gol": "0-3", "minuto": "58'", "descripcion": "<span class=\"azul\">Athenea</span> recibe en la frontal, recorta a Bergamaschi y dispara cruzado ajustado al palo."},
-        {"gol": "0-4", "minuto": "63'", "descripcion": "Córner que bota Caruso hacia <span class=\"azul\">Silvia</span> que controla y dispara con potencia al fondo de la red."},
+        {"gol": "0-4", "minuto": "63'", "descripcion": "Córner que bota Caruso hacia <span class=\"azul\">Silvia</span>, que controla y dispara con potencia al fondo de la red."},
         {"gol": "0-5", "minuto": "78'", "descripcion": "Andreia profundiza para <span class=\"azul\">Athenea</span> que encara a Ottey, sale por su derecha y fusila a Baldi."},
         {"gol": "0-6", "minuto": "85'", "descripcion": "Däbritz toca en la frontal para <span class=\"azul\">Bruun</span> que sorprende a Baldi con un punterazo a la media vuelta."},
         {"gol": "1-6", "minuto": "87'", "descripcion": "Córner que bota Giugliano y <span class=\"azul\">Corelli</span> remata de cabeza cruzado en el primer palo."}

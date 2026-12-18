@@ -2,7 +2,7 @@
     "titulo": "Real Madrid - Temporada 2026/27 - Copa del Rey",
     "atras": "indexTemporada.html?temporada=2627&categoria=m",
     "eliminatorias": [
-        {"nombre": "Dieciseisavos de Final", "unica": true, "partido1": "Real Ávila - Real Madrid", "enlace1": "partido.html?cod=2627_copa_1", "partido2": "", "enlace2": ""}
+        {"nombre": "Dieciseisavos de Final", "unica": true, "partido1": "Real Ávila 1 - 3 Real Madrid", "enlace1": "partido.html?cod=2627_copa_1", "partido2": "", "enlace2": ""}
     ],
     "liga": {},
     "previas": []
