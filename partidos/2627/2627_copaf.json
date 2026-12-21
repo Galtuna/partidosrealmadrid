@@ -2,7 +2,7 @@
     "titulo": "Real Madrid Femenino - Temporada 2026/27 - Copa de la Reina",
     "atras": "indexTemporada.html?temporada=2627&categoria=f",
     "eliminatorias": [
-        {"nombre": "Octavos de Final", "unica": true, "partido1": "Argual - Real Madrid", "enlace1": "partido.html?cod=2627_copaf_1", "partido2": "", "enlace2": ""}
+        {"nombre": "Octavos de Final", "unica": true, "partido1": "Argual 0 - 1 Real Madrid", "enlace1": "partido.html?cod=2627_copaf_1", "partido2": "", "enlace2": ""}
     ],
     "liga": {},
     "previas": []
