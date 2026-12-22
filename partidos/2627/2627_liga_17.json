@@ -49,7 +49,7 @@
     ],    
     "goles": [
         {"gol": "0-1", "minuto": "20'", "descripcion": "Penalti por mano de David Mella que transforma <span class=\"azul\">Mbappé</span>."},
-        {"gol": "0-2", "minuto": "65'", "descripcion": "Error de Soriano en salida entregando el balón a Arda Güler, y este asiste a <span class=\"azul\">Mbappé</span> que no perdona."},
+        {"gol": "0-2", "minuto": "65'", "descripcion": "Error de Soriano en salida que entrega el balón a Arda Güler, y este asiste a <span class=\"azul\">Mbappé</span> que no perdona."},
         {"gol": "0-3", "minuto": "78'", "descripcion": "<span class=\"azul\">Bellingham</span> recibe en la frontal, se abre hueco hacia el centro y dispara raso a contrapié de Leo Román."}
     ],
     "penaltis": []
